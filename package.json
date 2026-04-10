@@ -31,7 +31,7 @@
     "@aws-sdk/client-dynamodb": "3.1013.0",
     "@aws-sdk/lib-dynamodb": "3.1013.0",
     "@aws-sdk/util-dynamodb": "3.996.2",
-    "lodash": "4.17.23",
+    "lodash": "4.18.1",
     "winston": "3.19.0"
   },
   "description": "```\r yarn add https://github.com/wwalpha/dynamodb-helper.git\r or\r npm i https://github.com/wwalpha/dynamodb-helper.git\r ```",
